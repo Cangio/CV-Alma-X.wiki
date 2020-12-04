@@ -1,0 +1,2 @@
+Welcome to the CV-Alma-X wiki!
+This software is specifically designed for the maintenance task in ERC competition. That task is intended to demonstrate the ability of the rover to operate on a variety of manipulation elements, mounted on a panel. The team has to use the rover manipulating device to set switches to the required positions, measure electrical parameters, set other panel controls and observe indicator feedback. 
